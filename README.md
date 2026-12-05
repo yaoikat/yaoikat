@@ -58,6 +58,7 @@ i probably jst couldnt find it.. <br>
 </table>
 <br>
 <align="center" valign="middle">
+  
   ${\textsf{\color{#f84e34}'Cause every time you call, I fall again}}$ <br>
 ${\textsf{\color{#f84e34}And I get just a little bit depressed}}$  <br>
 <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=lpmqz3bufqngt56rz8g8mtxxc&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=false&profanity=false&bar_color=#ff4200&bar_color_cover=false">

@@ -1,7 +1,6 @@
-
-wip
 <div align="center">
-
+${\textsf{\color{#70c8ba}Lead me on, I won't ignore it, I'll go}}$ <br>
+${\textsf{\color{#70c8ba}Crazy. I think I'm a little bit obsessed}}$  <br>
 
 <table>
   <tr>
@@ -37,6 +36,7 @@ i block freely
 <tr>
   <td align="center" valign="middle">
     <br>
+    <img src="https://64.media.tumblr.com/3b75c0566c64cf97b8ad5eb1b77fe21a/761819ceb9ad4e7a-9c/s400x600/6407be0ed9aeb14576b11d1597f738c41b919d83.gif" width="100">
          <details>
 <summary>friends</summary>
 not in a specific order!! <br>
@@ -57,4 +57,6 @@ i probably jst couldnt find it.. <br>
 </table>
 <br>
 <align="center" valign="middle">
+  ${\textsf{\color{#f84e34}'Cause every time you call, I fall again}}$ <br>
+${\textsf{\color{#f84e34}And I get just a little bit depressed}}$  <br>
 <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=lpmqz3bufqngt56rz8g8mtxxc&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=false&profanity=false&bar_color=#ff4200&bar_color_cover=false">

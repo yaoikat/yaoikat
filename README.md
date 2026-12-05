@@ -17,7 +17,7 @@ wip
     <td align="center">
 andrei ${\textsf{\color{#70c8ba}or}}$  kat <br>
 he / it ${\textsf{\color{#f84e34} only!}}$  no they or ${\textsf{\color{#70c8ba}i block}}$ <br>
-16 yrs young ${\textsf{\color{#f84e34} #/kawaii}}$ 
+16 yrs young ${\textsf{\color{#f84e34} \#kawaii}}$ 
 <br>
       <details>
 <summary>xtra</summary>

@@ -56,8 +56,12 @@ i probably jst couldnt find it.. <br>
 </details>
          <details>
 <summary>links</summary>
-<a href="https://yaoikat.straw.page/" target="_blank">strawpage</a> , <a href="https://yaoikat.atabook.org/" target="_blank">ata</a> , <a href="https://toyhou.se/yaoikat" target="_blank">toyhouse</a>
-
+<a href="https://yaoikat.straw.page/" target="_blank">strawpage</a> , <a href="https://yaoikat.atabook.org/" target="_blank">ata</a> , <a href="https://toyhou.se/yaoikat" target="_blank">toyhouse</a> <br>
+           <a href="https://github.com/title-town" target="_blank">@title-town</a> <br>
+<img src="https://i.postimg.cc/nrNLwNv7/image.png" width="250"> <br>
+<a href="https://github.com/pt-everypony" target="_blank">@pt-everypony</a> <br>
+<img src="https://i.postimg.cc/m2FkF2sr/image.png" width="250"> 
+           
 </details>
     <br>
   </td>

@@ -75,4 +75,9 @@ i probably jst couldnt find it.. <br>
   
   ${\textsf{\color{#f84e34}'Cause every time you call, I fall again}}$ <br>
 ${\textsf{\color{#f84e34}And I get just a little bit depressed}}$  <br>
+<br>
+<img src="https://i.postimg.cc/hjy0QTYL/friends.png" width="500"><br>
+<a href="https://github.com/plut0sfork" target="_blank">@rick</a> , <a href="https://github.com/d3ff97" target="_blank">@womp</a> , <a href="https://github.com/timidcandle " target="_blank">@ivan</a> (behind skep) , <a href="https://github.com/skepsuu" target="_blank">@skep</a> , <a href="https://github.com/DlRKJAKE" target="_blank">@melody</a> , me & <a href="https://github.com/acornitrane" target="_blank">@maurice</a> <br>
+\+ davebot at the top idk the name of im so sorry.
+<br>
 <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=lpmqz3bufqngt56rz8g8mtxxc&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=false&profanity=false&bar_color=#ff4200&bar_color_cover=false">

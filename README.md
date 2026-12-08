@@ -52,7 +52,8 @@ i probably jst couldnt find it.. <br>
 <a href="https://github.com/d3ff97" target="_blank">@womp</a> , <a href="https://github.com/skepsuu" target="_blank">@skep</a> , <a href="https://github.com/BARTSlMPSON" target="_blank">@clovr</a> , <br>
 <a href="https://github.com/lycanthrobby" target="_blank">@robby</a> , <a href="https://github.com/plut0sfork" target="_blank">@rick</a> , <a href="https://github.com/DlRKJAKE" target="_blank">@melody</a> , <br>
 <a href="https://github.com/porcelainCounselor" target="_blank">@ᴦᴩᴇнᴋ</a> , <a href="https://github.com/tomorrowsDream" target="_blank">@yunya</a> , <a href="https://github.com/strifespecibus" target="_blank">@ky</a> , <br> 
-<a href="https://github.com/acornitrane" target="_blank">@maurice</a> , <a href="https://github.com/turntechtg" target="_blank">@mobius</a> , etc!!
+<a href="https://github.com/acornitrane" target="_blank">@maurice</a> , <a href="https://github.com/turntechtg" target="_blank">@mobius</a> , <br> 
+<a href="https://github.com/striderstuck" target="_blank">@stri</a> , <a href="https://github.com/verymanlymuppet" target="_blank">@muppet</a> , etc!!
            
 </details>
          <details>

@@ -1,7 +1,7 @@
 <div align="center">
   
-${\textsf{\color{#70c8ba}Lead me on, I won't ignore it, I'll go}}$ <br>
-${\textsf{\color{#70c8ba}Crazy. I think I'm a little bit obsessed}}$  <br>
+${\textsf{\color{#70c8ba}I will have you. Yes, I will have you .}}$ <br>
+${\textsf{\color{#70c8ba}I will find a way and I will have you .}}$  <br>
 
 <table>
   <tr>
@@ -74,8 +74,8 @@ i probably jst couldnt find it.. <br>
 <br>
 <align="center" valign="middle">
   
-  ${\textsf{\color{#f84e34}'Cause every time you call, I fall again}}$ <br>
-${\textsf{\color{#f84e34}And I get just a little bit depressed}}$  <br>
+  ${\textsf{\color{#f84e34}Like a butterfly . A wild butterfly .}}$ <br>
+${\textsf{\color{#f84e34}I will collect you and capture you .}}$  <br>
 <br>
 <img src="https://i.postimg.cc/hjy0QTYL/friends.png" width="500"><br>
 <a href="https://github.com/plut0sfork" target="_blank">@rick</a> , <a href="https://github.com/d3ff97" target="_blank">@womp</a> , <a href="https://github.com/timidcandle" target="_blank">@ivan</a> (behind skep) , <a href="https://github.com/skepsuu" target="_blank">@skep</a> , <a href="https://github.com/DlRKJAKE" target="_blank">@melody</a> , me , <a href="https://github.com/acornitrane" target="_blank">@maurice</a> & dorian (@ the top) <br>

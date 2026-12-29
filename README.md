@@ -53,7 +53,8 @@ i probably jst couldnt find it.. <br>
 <a href="https://github.com/plut0sfork" target="_blank">@rick</a> , <a href="https://github.com/DlRKJAKE" target="_blank">@melody</a> , <br>
 <a href="https://github.com/porcelainCounselor" target="_blank">@ᴦᴩᴇнᴋ</a> , <a href="https://github.com/tomorrowsDream" target="_blank">@yunya</a> , <a href="https://github.com/strifespecibus" target="_blank">@ky</a> , <br> 
 <a href="https://github.com/acornitrane" target="_blank">@maurice</a> , <a href="https://github.com/turntechtg" target="_blank">@mobius</a> , <br> 
-<a href="https://github.com/striderstuck" target="_blank">@stri</a> , <a href="https://github.com/verymanlymuppet" target="_blank">@muppet</a> , etc!!
+<a href="https://github.com/striderstuck" target="_blank">@stri</a> , <a href="https://github.com/verymanlymuppet" target="_blank">@muppet</a> , <a href="https://github.com/f1refist" target="_blank">@ruth</a> <br>
+           <a href="https://github.com/abundantanarchy" target="_blank">@anarchy</a> , <a href="https://github.com/broocksz" target="_blank">@broocksz</a> etc!!
            
 </details>
          <details>
